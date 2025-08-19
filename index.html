@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My social links</title>
+    <!-- Tích hợp Tailwind CSS để tạo kiểu nhanh chóng -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tích hợp Font Awesome để sử dụng biểu tượng -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* CSS tùy chỉnh để ảnh nền lấp đầy màn hình */
+        #background-image {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -100;
+            object-fit: cover; /* Đảm bảo ảnh che phủ toàn bộ không gian */
+            filter: brightness(0.6); /* Giảm độ sáng của ảnh để nội dung nổi bật hơn */
+        }
+        /* Phông chữ tùy chỉnh */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Hiệu ứng mờ cho container nội dung */
+        .profile-container {
+            background-color: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        /* Hiệu ứng khi di chuột vào liên kết */
+        .social-link {
+            transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out;
+        }
+        .social-link:hover {
+            transform: scale(1.05);
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Ảnh nền -->
+    <!-- THAY ĐỔI: Thay thế src bằng đường dẫn đến ảnh của bạn -->
+    <img src="https://images.pexels.com/photos/3573603/pexels-photo-3573603.jpeg" alt="Ảnh nền cây cầu lúc hoàng hôn" id="background-image">
+
+    <!-- Container chính -->
+    <div class="flex items-center justify-center min-h-screen p-4">
+        <div class="profile-container w-full max-w-md mx-auto rounded-2xl p-8 shadow-lg text-center">
+            
+            <!-- Ảnh đại diện -->
+            <!-- THAY ĐỔI: Thay thế src bằng đường dẫn đến ảnh đại diện của bạn -->
+            <img 
+                src="https://i.pinimg.com/736x/aa/35/ff/aa35ff32fb4e9b08dec5a098bbcd4907.jpg" 
+                alt="Ảnh đại diện" 
+                class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-gray-400 object-cover"
+                onerror="this.onerror=null; this.src='https://placehold.co/150x150/334155/ffffff?text=Error';"
+            >
+            
+            <!-- Tên người dùng -->
+            <h1 class="text-2xl font-bold mb-1">Nguyen Phu Huy</h1>
+            <p class="text-gray-300 mb-6">Hello! This my links</p>
+
+            <!-- Danh sách liên kết -->
+            <div class="space-y-4">
+                <!-- THAY ĐỔI: Thay thế href="#" bằng liên kết thật của bạn -->
+                <a href="https://www.facebook.com/profile.php?id=61577888698568" class="social-link bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center w-full">
+                    <i class="fab fa-facebook fa-lg mr-3"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.tiktok.com/@zst.nguyen?is_from_webapp=1&sender_device=pc" class="social-link bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center w-full">
+                    <i class="fab fa-tiktok fa-lg mr-3"></i>
+                    <span>TikTok</span>
+                </a>
+                <a href="https://www.instagram.com/zest.nguyen/" class="social-link bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center w-full">
+                    <i class="fab fa-instagram fa-lg mr-3"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.roblox.com/users/4323359946/profile" class="social-link bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-lg flex items-center justify-center w-full">
+                    <i class="fab fa-roblox fa-lg mr-3"></i>
+                    <span>Roblox</span>
+                </a>
+            </div>
+
+            <!-- Footer Bio -->
+            <footer class="mt-8 pt-6 border-t border-gray-500/30 text-center text-gray-400 text-sm">
+                <p>75 Thừa Thiên Huế.</p>
+                <p class="mt-2">&copy; 6969 NguyenPhuHuy. All lgbt get out.</p>
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
